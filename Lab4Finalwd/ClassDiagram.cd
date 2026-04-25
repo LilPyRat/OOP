@@ -1,0 +1,123 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ClassDiagram MajorVersion="1" MinorVersion="1">
+  <Class Name="IVisibility" Collapsed="true">
+    <Position X="8" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAEAAAAAAAAAAEAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Chandelier.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Location" Collapsed="true">
+    <Position X="5" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>ABAAAAAAAAAAAAYAAAIAAAAAAAAAAAAAYAAAAAAAYAA=</HashCode>
+      <FileName>Chandelier.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Point" Collapsed="true">
+    <Position X="5" Y="1.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAIIgAASEAAAAAAAAAAMAAAIAIEAAAAAAAA=</HashCode>
+      <FileName>Chandelier.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="IBorder" Collapsed="true">
+    <Position X="8" Y="2" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAIAAAAAIgAAQAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Chandelier.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="ABC_Figure" Collapsed="true">
+    <Position X="5" Y="3.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAEAAAAIAIAAEAAIgAAQAAAEAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Chandelier.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Stone" Collapsed="true">
+    <Position X="12.5" Y="5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAIAAEAAIgAAQAAAEAAAAEAAAAAAAAAA=</HashCode>
+      <FileName>Chandelier.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="IChandelier" Collapsed="true">
+    <Position X="8.25" Y="7" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAQAABAAAAQAAAAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Chandelier.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Chandelier" Collapsed="true">
+    <Position X="5" Y="7" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAQAABAAAIQAEAAIgAAQQAAEAQAAAAAAAAAAAAA=</HashCode>
+      <FileName>Chandelier.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="DoubleChandelier" Collapsed="true">
+    <Position X="5" Y="8.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAQAABQAAASAEAAAAAAAAAAEAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Chandelier.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="BrokenChandelier" Collapsed="true">
+    <Position X="9.5" Y="8.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAQAABAAAAQAEAAAAAAAQAAEAAAAAEAAAAAAAAA=</HashCode>
+      <FileName>Chandelier.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="QuintupleChandelier" Collapsed="true">
+    <Position X="0.5" Y="8.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAUAABAAAAQAEAAAAAAAAAAEAAAAAAAAAAAAAAQ=</HashCode>
+      <FileName>Chandelier.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="RedChandelier" Collapsed="true">
+    <Position X="2.75" Y="8.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAQAABAAQAQAEAAAAAgAAAAEAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Chandelier.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="RedDoubleChandelier" Collapsed="true">
+    <Position X="2.75" Y="10" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAQAABABAAQAEAAAAAAAAAEEAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Chandelier.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="DoublePlafonChandelier" Collapsed="true">
+    <Position X="7.25" Y="8.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAwAABAAAAQAEAAAAAAAAABEAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Chandelier.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="RedPaint" Collapsed="true">
+    <Position X="16.75" Y="5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAIAAEAAMgAAQAAAEAAAAAAAAAAgAAAA=</HashCode>
+      <FileName>Chandelier.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Shop" Collapsed="true">
+    <Position X="14.75" Y="5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAIAAEAAIgABQAACEAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Chandelier.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="WaterDrop" Collapsed="true">
+    <Position X="10.5" Y="5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>ABAAAAAAAAAAAIBAEAAIgAAQAAAEAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Chandelier.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Font Name="Segoe UI" Size="9" />
+</ClassDiagram>
